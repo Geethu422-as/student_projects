@@ -1,0 +1,57 @@
+.wcu{
+    background-color: lightgray;
+}
+.img{
+    width:50px;
+    height: 50px;
+}
+.con-wcu{
+    border-radius: 30px;
+    padding: 30px;
+    margin: 30px;
+    background-color: white;
+
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+#text{
+    color: black;
+}
+.bg{
+    background-image: url("https://img.freepik.com/free-photo/top-view-table-full-food_23-2149209253.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+   .img-1{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+   }
+   .con-em{
+    border-radius: 30px;
+   }
+   .img-2{
+    width:300px;
+    height: 300px;
+    border-radius: 30px;
+
+   }
+.img-3{
+     width:300px;
+    height: 300px;
+
+}
+
+   .img-4{
+    width: 150px;
+    height: 150px;
+
+
+
+   }
+   .thank{
+   background-image: linear-gradient(to top, red,green);
+   }
